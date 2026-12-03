@@ -5,11 +5,11 @@
     ":dependencyDashboard"
   ],
   "timezone": "Europe/Copenhagen",
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Dependency Dashboard",
-  "dependencyDashboardLabels": [
-    "dependencies"
-  ],
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Dependency Dashboard",
+    "labels": ["dependencies"]
+  },
   "labels": [
     "dependencies"
   ],
